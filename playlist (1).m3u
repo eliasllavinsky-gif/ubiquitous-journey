@@ -1,0 +1,670 @@
+#EXTM3U
+
+#EXTINF:-1 channel-id="9-news" tvg-name="9 News",9 News
+http://localhost:5589/hls/9-news/stream.m3u8
+
+#EXTINF:-1 channel-id="ae" group-title="Documentary;Entertainment" tvg-name="A&E" tvc-guide-stationid="51529",A&E
+http://localhost:5589/hls/ae/stream.m3u8
+
+#EXTINF:-1 channel-id="aep" group-title="Documentary;Entertainment" tvg-name="A&E (Pacific)" tvc-guide-stationid="57439",A&E (Pacific)
+http://localhost:5589/hls/aep/stream.m3u8
+
+#EXTINF:-1 channel-id="abc" group-title="Local" tvg-name="ABC" tvc-guide-tags="Local",ABC
+http://localhost:5589/hls/abc/stream.m3u8
+
+#EXTINF:-1 channel-id="abcnews" group-title="News" tvg-name="ABC News Live" tvc-guide-stationid="113380",ABC News Live
+http://localhost:5589/hls/abcnews/stream.m3u8
+
+#EXTINF:-1 channel-id="espnacc" group-title="Sports" tvg-name="ACC Network" tvc-guide-stationid="111871",ACC Network
+http://localhost:5589/hls/espnacc/stream.m3u8
+
+#EXTINF:-1 channel-id="all-reality-we-tv" tvg-name="All Reality We TV",All Reality We TV
+http://localhost:5589/hls/all-reality-we-tv/stream.m3u8
+
+#EXTINF:-1 channel-id="amc" group-title="Entertainment;Movies" tvg-name="AMC" tvc-guide-stationid="59337",AMC
+http://localhost:5589/hls/amc/stream.m3u8
+
+#EXTINF:-1 channel-id="amcp" group-title="Entertainment;Movies" tvg-name="AMC (Pacific)" tvc-guide-stationid="78836",AMC (Pacific)
+http://localhost:5589/hls/amcp/stream.m3u8
+
+#EXTINF:-1 channel-id="amcthrillers" group-title="Entertainment;Movies" tvg-name="AMC Thrillers" tvc-guide-stationid="115678",AMC Thrillers
+http://localhost:5589/hls/amcthrillers/stream.m3u8
+
+#EXTINF:-1 channel-id="ahc" group-title="Documentary" tvg-name="American Heroes" tvc-guide-stationid="78808",American Heroes
+http://localhost:5589/hls/ahc/stream.m3u8
+
+#EXTINF:-1 channel-id="animal" group-title="Documentary" tvg-name="Animal Planet" tvc-guide-stationid="57394",Animal Planet
+http://localhost:5589/hls/animal/stream.m3u8
+
+#EXTINF:-1 channel-id="animalp" group-title="Documentary" tvg-name="Animal Planet (Pacific)" tvc-guide-stationid="68785",Animal Planet (Pacific)
+http://localhost:5589/hls/animalp/stream.m3u8
+
+#EXTINF:-1 channel-id="awe" tvg-name="AWE",AWE
+http://localhost:5589/hls/awe/stream.m3u8
+
+#EXTINF:-1 channel-id="bbcamerica" group-title="Entertainment" tvg-name="BBC America" tvc-guide-stationid="64492",BBC America
+http://localhost:5589/hls/bbcamerica/stream.m3u8
+
+#EXTINF:-1 channel-id="bbcamericap" group-title="Entertainment" tvg-name="BBC America (Pacific)" tvc-guide-stationid="76739",BBC America (Pacific)
+http://localhost:5589/hls/bbcamericap/stream.m3u8
+
+#EXTINF:-1 channel-id="bbcnews" group-title="News" tvg-name="BBC News (North America)" tvc-guide-stationid="101449",BBC News (North America)
+http://localhost:5589/hls/bbcnews/stream.m3u8
+
+#EXTINF:-1 channel-id="bet" group-title="Entertainment" tvg-name="BET" tvc-guide-stationid="63236",BET
+http://localhost:5589/hls/bet/stream.m3u8
+
+#EXTINF:-1 channel-id="betp" group-title="Entertainment" tvg-name="BET (Pacific)" tvc-guide-stationid="64673",BET (Pacific)
+http://localhost:5589/hls/betp/stream.m3u8
+
+#EXTINF:-1 channel-id="bether" group-title="Entertainment" tvg-name="BET Her" tvc-guide-stationid="63220",BET Her
+http://localhost:5589/hls/bether/stream.m3u8
+
+#EXTINF:-1 channel-id="betherp" group-title="Entertainment" tvg-name="BET Her (Pacific)" tvc-guide-stationid="97360",BET Her (Pacific)
+http://localhost:5589/hls/betherp/stream.m3u8
+
+#EXTINF:-1 channel-id="bigten" group-title="Sports" tvg-name="Big 10" tvc-guide-stationid="58321",Big 10
+http://localhost:5589/hls/bigten/stream.m3u8
+
+#EXTINF:-1 channel-id="bloombergoriginals" group-title="News" tvg-name="Bloomberg Originals" tvc-guide-stationid="175656",Bloomberg Originals
+http://localhost:5589/hls/bloombergoriginals/stream.m3u8
+
+#EXTINF:-1 channel-id="bloomberg" group-title="News" tvg-name="Bloomberg Television" tvc-guide-stationid="71799",Bloomberg Television
+http://localhost:5589/hls/bloomberg/stream.m3u8
+
+#EXTINF:-1 channel-id="bounce" tvg-name="Bounce",Bounce
+http://localhost:5589/hls/bounce/stream.m3u8
+
+#EXTINF:-1 channel-id="bravo" group-title="Entertainment" tvg-name="Bravo" tvc-guide-stationid="58625",Bravo
+http://localhost:5589/hls/bravo/stream.m3u8
+
+#EXTINF:-1 channel-id="bravop" group-title="Entertainment" tvg-name="Bravo (Pacific)" tvc-guide-stationid="73994",Bravo (Pacific)
+http://localhost:5589/hls/bravop/stream.m3u8
+
+#EXTINF:-1 channel-id="cspan" group-title="News" tvg-name="C-SPAN" tvc-guide-stationid="68344",C-SPAN
+http://localhost:5589/hls/cspan/stream.m3u8
+
+#EXTINF:-1 channel-id="cspan2" group-title="News" tvg-name="C-SPAN 2" tvc-guide-stationid="68334",C-SPAN 2
+http://localhost:5589/hls/cspan2/stream.m3u8
+
+#EXTINF:-1 channel-id="cspan3" group-title="News" tvg-name="C-SPAN 3" tvc-guide-stationid="68332",C-SPAN 3
+http://localhost:5589/hls/cspan3/stream.m3u8
+
+#EXTINF:-1 channel-id="carstv" tvg-name="Cars.TV",Cars.TV
+http://localhost:5589/hls/carstv/stream.m3u8
+
+#EXTINF:-1 channel-id="cartoon" group-title="Kids" tvg-name="Cartoon Network" tvc-guide-stationid="60048",Cartoon Network
+http://localhost:5589/hls/cartoon/stream.m3u8
+
+#EXTINF:-1 channel-id="cartoonp" group-title="Kids" tvg-name="Cartoon Network (Pacific)" tvc-guide-stationid="67703",Cartoon Network (Pacific)
+http://localhost:5589/hls/cartoonp/stream.m3u8
+
+#EXTINF:-1 channel-id="cbs" group-title="Local" tvg-name="CBS" tvc-guide-tags="Local",CBS
+http://localhost:5589/hls/cbs/stream.m3u8
+
+#EXTINF:-1 channel-id="cbssports" group-title="Sports" tvg-name="CBS Sports Network" tvc-guide-stationid="59250",CBS Sports Network
+http://localhost:5589/hls/cbssports/stream.m3u8
+
+#EXTINF:-1 channel-id="charge" tvg-name="CHARGE!",CHARGE!
+http://localhost:5589/hls/charge/stream.m3u8
+
+#EXTINF:-1 channel-id="cheddar" tvg-name="Cheddar",Cheddar
+http://localhost:5589/hls/cheddar/stream.m3u8
+
+#EXTINF:-1 channel-id="cmt" group-title="Entertainment" tvg-name="CMT" tvc-guide-stationid="59440",CMT
+http://localhost:5589/hls/cmt/stream.m3u8
+
+#EXTINF:-1 channel-id="cmtp" group-title="Entertainment" tvg-name="CMT (Pacific)" tvc-guide-stationid="64610",CMT (Pacific)
+http://localhost:5589/hls/cmtp/stream.m3u8
+
+#EXTINF:-1 channel-id="cnbc" group-title="News" tvg-name="CNBC" tvc-guide-stationid="58780",CNBC
+http://localhost:5589/hls/cnbc/stream.m3u8
+
+#EXTINF:-1 channel-id="cnn" group-title="News" tvg-name="CNN" tvc-guide-stationid="58646",CNN
+http://localhost:5589/hls/cnn/stream.m3u8
+
+#EXTINF:-1 channel-id="cnni" group-title="News" tvg-name="CNN International" tvc-guide-stationid="83110",CNN International
+http://localhost:5589/hls/cnni/stream.m3u8
+
+#EXTINF:-1 channel-id="colorados-own" tvg-name="Colorado's Own",Colorado's Own
+http://localhost:5589/hls/colorados-own/stream.m3u8
+
+#EXTINF:-1 channel-id="comedycentral" group-title="Entertainment" tvg-name="Comedy Central" tvc-guide-stationid="62420",Comedy Central
+http://localhost:5589/hls/comedycentral/stream.m3u8
+
+#EXTINF:-1 channel-id="comedycentralp" group-title="Entertainment" tvg-name="Comedy Central (Pacific)" tvc-guide-stationid="64599",Comedy Central (Pacific)
+http://localhost:5589/hls/comedycentralp/stream.m3u8
+
+#EXTINF:-1 channel-id="comedytv" tvg-name="Comedy.TV",Comedy.TV
+http://localhost:5589/hls/comedytv/stream.m3u8
+
+#EXTINF:-1 channel-id="comet-tv" tvg-name="Comet TV",Comet TV
+http://localhost:5589/hls/comet-tv/stream.m3u8
+
+#EXTINF:-1 channel-id="cooking" group-title="Lifestyle" tvg-name="Cooking" tvc-guide-stationid="68065",Cooking
+http://localhost:5589/hls/cooking/stream.m3u8
+
+#EXTINF:-1 channel-id="court-tv" tvg-name="Court TV",Court TV
+http://localhost:5589/hls/court-tv/stream.m3u8
+
+#EXTINF:-1 channel-id="cozi" tvg-name="Cozi",Cozi
+http://localhost:5589/hls/cozi/stream.m3u8
+
+#EXTINF:-1 channel-id="cw" group-title="Local" tvg-name="CW" tvc-guide-tags="Local",CW
+http://localhost:5589/hls/cw/stream.m3u8
+
+#EXTINF:-1 channel-id="dabl" tvg-name="Dabl",Dabl
+http://localhost:5589/hls/dabl/stream.m3u8
+
+#EXTINF:-1 channel-id="denver-7" tvg-name="Denver 7",Denver 7
+http://localhost:5589/hls/denver-7/stream.m3u8
+
+#EXTINF:-1 channel-id="destinationamerica" group-title="Documentary" tvg-name="Destination America" tvc-guide-stationid="60468",Destination America
+http://localhost:5589/hls/destinationamerica/stream.m3u8
+
+#EXTINF:-1 channel-id="discovery" group-title="Documentary" tvg-name="Discovery" tvc-guide-stationid="56905",Discovery
+http://localhost:5589/hls/discovery/stream.m3u8
+
+#EXTINF:-1 channel-id="discoveryp" group-title="Documentary" tvg-name="Discovery (Pacific)" tvc-guide-stationid="80399",Discovery (Pacific)
+http://localhost:5589/hls/discoveryp/stream.m3u8
+
+#EXTINF:-1 channel-id="discoverylife" group-title="Documentary" tvg-name="Discovery Life" tvc-guide-stationid="92204",Discovery Life
+http://localhost:5589/hls/discoverylife/stream.m3u8
+
+#EXTINF:-1 channel-id="discoveryturbo" group-title="Documentary" tvg-name="Discovery Turbo" tvc-guide-stationid="31046",Discovery Turbo
+http://localhost:5589/hls/discoveryturbo/stream.m3u8
+
+#EXTINF:-1 channel-id="disney" group-title="Kids" tvg-name="Disney" tvc-guide-stationid="59684",Disney
+http://localhost:5589/hls/disney/stream.m3u8
+
+#EXTINF:-1 channel-id="disneyp" group-title="Kids" tvg-name="Disney (Pacific)" tvc-guide-stationid="63320",Disney (Pacific)
+http://localhost:5589/hls/disneyp/stream.m3u8
+
+#EXTINF:-1 channel-id="disneyjr" group-title="Kids" tvg-name="Disney Jr." tvc-guide-stationid="74885",Disney Jr.
+http://localhost:5589/hls/disneyjr/stream.m3u8
+
+#EXTINF:-1 channel-id="disneyjrp" group-title="Kids" tvg-name="Disney Jr. (Pacific)" tvc-guide-stationid="75004",Disney Jr. (Pacific)
+http://localhost:5589/hls/disneyjrp/stream.m3u8
+
+#EXTINF:-1 channel-id="disneyxd" group-title="Kids" tvg-name="Disney XD" tvc-guide-stationid="60006",Disney XD
+http://localhost:5589/hls/disneyxd/stream.m3u8
+
+#EXTINF:-1 channel-id="disneyxdp" group-title="Kids" tvg-name="Disney XD (Pacific)" tvc-guide-stationid="63322",Disney XD (Pacific)
+http://localhost:5589/hls/disneyxdp/stream.m3u8
+
+#EXTINF:-1 channel-id="e" group-title="Entertainment" tvg-name="E!" tvc-guide-stationid="61812",E!
+http://localhost:5589/hls/e/stream.m3u8
+
+#EXTINF:-1 channel-id="ep" group-title="Entertainment" tvg-name="E! (Pacific)" tvc-guide-stationid="91579",E! (Pacific)
+http://localhost:5589/hls/ep/stream.m3u8
+
+#EXTINF:-1 channel-id="espn" group-title="Sports" tvg-name="ESPN" tvc-guide-stationid="32645",ESPN
+http://localhost:5589/hls/espn/stream.m3u8
+
+#EXTINF:-1 channel-id="espndeportes" group-title="Sports" tvg-name="ESPN Deportes" tvc-guide-stationid="71914",ESPN Deportes
+http://localhost:5589/hls/espndeportes/stream.m3u8
+
+#EXTINF:-1 channel-id="espn2" group-title="Sports" tvg-name="ESPN2" tvc-guide-stationid="45507",ESPN2
+http://localhost:5589/hls/espn2/stream.m3u8
+
+#EXTINF:-1 channel-id="espnews" group-title="Sports" tvg-name="ESPNews" tvc-guide-stationid="59976",ESPNews
+http://localhost:5589/hls/espnews/stream.m3u8
+
+#EXTINF:-1 channel-id="espnu" group-title="Sports" tvg-name="ESPNU" tvc-guide-stationid="60696",ESPNU
+http://localhost:5589/hls/espnu/stream.m3u8
+
+#EXTINF:-1 channel-id="food" group-title="Lifestyle" tvg-name="Food Network" tvc-guide-stationid="50747",Food Network
+http://localhost:5589/hls/food/stream.m3u8
+
+#EXTINF:-1 channel-id="foodp" group-title="Lifestyle" tvg-name="Food Network (Pacific)" tvc-guide-stationid="82119",Food Network (Pacific)
+http://localhost:5589/hls/foodp/stream.m3u8
+
+#EXTINF:-1 channel-id="fox" group-title="Local" tvg-name="Fox" tvc-guide-tags="Local",Fox
+http://localhost:5589/hls/fox/stream.m3u8
+
+#EXTINF:-1 channel-id="fbc" group-title="News" tvg-name="Fox Business" tvc-guide-stationid="58718",Fox Business
+http://localhost:5589/hls/fbc/stream.m3u8
+
+#EXTINF:-1 channel-id="foxdeportes" group-title="Sports" tvg-name="Fox Deportes" tvc-guide-stationid="72189",Fox Deportes
+http://localhost:5589/hls/foxdeportes/stream.m3u8
+
+#EXTINF:-1 channel-id="fnc" group-title="News" tvg-name="Fox News" tvc-guide-stationid="60179",Fox News
+http://localhost:5589/hls/fnc/stream.m3u8
+
+#EXTINF:-1 channel-id="foxsoccerplus" group-title="Sports" tvg-name="Fox Soccer Plus" tvc-guide-stationid="66879",Fox Soccer Plus
+http://localhost:5589/hls/foxsoccerplus/stream.m3u8
+
+#EXTINF:-1 channel-id="fox-soul" tvg-name="FOX SOUL",FOX SOUL
+http://localhost:5589/hls/fox-soul/stream.m3u8
+
+#EXTINF:-1 channel-id="fox-weather" tvg-name="FOX Weather",FOX Weather
+http://localhost:5589/hls/fox-weather/stream.m3u8
+
+#EXTINF:-1 channel-id="france24" group-title="News" tvg-name="France 24" tvc-guide-stationid="60961",France 24
+http://localhost:5589/hls/france24/stream.m3u8
+
+#EXTINF:-1 channel-id="france24fr" group-title="News" tvg-name="France 24 (French)" tvc-guide-stationid="58685",France 24 (French)
+http://localhost:5589/hls/france24fr/stream.m3u8
+
+#EXTINF:-1 channel-id="freeform" group-title="Entertainment" tvg-name="Freeform" tvc-guide-stationid="59615",Freeform
+http://localhost:5589/hls/freeform/stream.m3u8
+
+#EXTINF:-1 channel-id="freeformp" group-title="Entertainment" tvg-name="Freeform (Pacific)" tvc-guide-stationid="63324",Freeform (Pacific)
+http://localhost:5589/hls/freeformp/stream.m3u8
+
+#EXTINF:-1 channel-id="fs1" group-title="Sports" tvg-name="FS1" tvc-guide-stationid="82547",FS1
+http://localhost:5589/hls/fs1/stream.m3u8
+
+#EXTINF:-1 channel-id="fs2" group-title="Sports" tvg-name="FS2" tvc-guide-stationid="59305",FS2
+http://localhost:5589/hls/fs2/stream.m3u8
+
+#EXTINF:-1 channel-id="fx" group-title="Entertainment" tvg-name="FX" tvc-guide-stationid="58574",FX
+http://localhost:5589/hls/fx/stream.m3u8
+
+#EXTINF:-1 channel-id="fxp" group-title="Entertainment" tvg-name="FX (Pacific)" tvc-guide-stationid="59814",FX (Pacific)
+http://localhost:5589/hls/fxp/stream.m3u8
+
+#EXTINF:-1 channel-id="fxm" group-title="Movies" tvg-name="FXM" tvc-guide-stationid="70253",FXM
+http://localhost:5589/hls/fxm/stream.m3u8
+
+#EXTINF:-1 channel-id="fxmp" group-title="Movies" tvg-name="FXM (Pacific)" tvc-guide-stationid="98488",FXM (Pacific)
+http://localhost:5589/hls/fxmp/stream.m3u8
+
+#EXTINF:-1 channel-id="fxx" group-title="Entertainment" tvg-name="FXX" tvc-guide-stationid="66379",FXX
+http://localhost:5589/hls/fxx/stream.m3u8
+
+#EXTINF:-1 channel-id="fxxp" group-title="Entertainment" tvg-name="FXX (Pacific)" tvc-guide-stationid="82571",FXX (Pacific)
+http://localhost:5589/hls/fxxp/stream.m3u8
+
+#EXTINF:-1 channel-id="fyi" group-title="Entertainment" tvg-name="FYI" tvc-guide-stationid="58988",FYI
+http://localhost:5589/hls/fyi/stream.m3u8
+
+#EXTINF:-1 channel-id="fyip" group-title="Entertainment" tvg-name="FYI (Pacific)" tvc-guide-stationid="92372",FYI (Pacific)
+http://localhost:5589/hls/fyip/stream.m3u8
+
+#EXTINF:-1 channel-id="galavision" tvg-name="Galavision",Galavision
+http://localhost:5589/hls/galavision/stream.m3u8
+
+#EXTINF:-1 channel-id="gameshow" group-title="Entertainment" tvg-name="Game Show Network" tvc-guide-stationid="68827",Game Show Network
+http://localhost:5589/hls/gameshow/stream.m3u8
+
+#EXTINF:-1 channel-id="gameshowp" group-title="Entertainment" tvg-name="Game Show Network (Pacific)" tvc-guide-stationid="90210",Game Show Network (Pacific)
+http://localhost:5589/hls/gameshowp/stream.m3u8
+
+#EXTINF:-1 channel-id="gfam" tvg-name="GFAM",GFAM
+http://localhost:5589/hls/gfam/stream.m3u8
+
+#EXTINF:-1 channel-id="gliv" tvg-name="GLIV",GLIV
+http://localhost:5589/hls/gliv/stream.m3u8
+
+#EXTINF:-1 channel-id="golf" group-title="Sports" tvg-name="Golf" tvc-guide-stationid="61854",Golf
+http://localhost:5589/hls/golf/stream.m3u8
+
+#EXTINF:-1 channel-id="great" tvg-name="GREAT",GREAT
+http://localhost:5589/hls/great/stream.m3u8
+
+#EXTINF:-1 channel-id="hallmark" group-title="Entertainment" tvg-name="Hallmark" tvc-guide-stationid="66268",Hallmark
+http://localhost:5589/hls/hallmark/stream.m3u8
+
+#EXTINF:-1 channel-id="hallmarkp" group-title="Entertainment" tvg-name="Hallmark (Pacific)" tvc-guide-stationid="66415",Hallmark (Pacific)
+http://localhost:5589/hls/hallmarkp/stream.m3u8
+
+#EXTINF:-1 channel-id="hallmarkfamily" group-title="Entertainment" tvg-name="Hallmark Family" tvc-guide-stationid="105723",Hallmark Family
+http://localhost:5589/hls/hallmarkfamily/stream.m3u8
+
+#EXTINF:-1 channel-id="hallmarkmystery" group-title="Entertainment" tvg-name="Hallmark Mystery" tvc-guide-stationid="46710",Hallmark Mystery
+http://localhost:5589/hls/hallmarkmystery/stream.m3u8
+
+#EXTINF:-1 channel-id="hallmarkmysteryp" group-title="Entertainment" tvg-name="Hallmark Mystery (Pacific)" tvc-guide-stationid="66412",Hallmark Mystery (Pacific)
+http://localhost:5589/hls/hallmarkmysteryp/stream.m3u8
+
+#EXTINF:-1 channel-id="hbcu-go" tvg-name="HBCU GO",HBCU GO
+http://localhost:5589/hls/hbcu-go/stream.m3u8
+
+#EXTINF:-1 channel-id="hbo" group-title="HBO;Movies" tvg-name="HBO" tvc-guide-stationid="19548",HBO
+http://localhost:5589/hls/hbo/stream.m3u8
+
+#EXTINF:-1 channel-id="hbocomedy" group-title="HBO;Movies" tvg-name="HBO Comedy" tvc-guide-stationid="59839",HBO Comedy
+http://localhost:5589/hls/hbocomedy/stream.m3u8
+
+#EXTINF:-1 channel-id="hbodrama" group-title="HBO;Movies" tvg-name="HBO Drama" tvc-guide-stationid="59363",HBO Drama
+http://localhost:5589/hls/hbodrama/stream.m3u8
+
+#EXTINF:-1 channel-id="hbohits" group-title="HBO;Movies" tvg-name="HBO Hits" tvc-guide-stationid="59368",HBO Hits
+http://localhost:5589/hls/hbohits/stream.m3u8
+
+#EXTINF:-1 channel-id="hbomovies" group-title="HBO;Movies" tvg-name="HBO Movies" tvc-guide-stationid="59845",HBO Movies
+http://localhost:5589/hls/hbomovies/stream.m3u8
+
+#EXTINF:-1 channel-id="hgtv" group-title="Lifestyle" tvg-name="HGTV" tvc-guide-stationid="49788",HGTV
+http://localhost:5589/hls/hgtv/stream.m3u8
+
+#EXTINF:-1 channel-id="hgtvp" group-title="Lifestyle" tvg-name="HGTV (Pacific)" tvc-guide-stationid="87317",HGTV (Pacific)
+http://localhost:5589/hls/hgtvp/stream.m3u8
+
+#EXTINF:-1 channel-id="history" group-title="Documentary" tvg-name="History" tvc-guide-stationid="57708",History
+http://localhost:5589/hls/history/stream.m3u8
+
+#EXTINF:-1 channel-id="historyp" group-title="Documentary" tvg-name="History (Pacific)" tvc-guide-stationid="88545",History (Pacific)
+http://localhost:5589/hls/historyp/stream.m3u8
+
+#EXTINF:-1 channel-id="hln" group-title="News" tvg-name="HLN" tvc-guide-stationid="64549",HLN
+http://localhost:5589/hls/hln/stream.m3u8
+
+#EXTINF:-1 channel-id="hsn" tvg-name="HSN",HSN
+http://localhost:5589/hls/hsn/stream.m3u8
+
+#EXTINF:-1 channel-id="ifc" group-title="Entertainment;Movies" tvg-name="IFC" tvc-guide-stationid="59444",IFC
+http://localhost:5589/hls/ifc/stream.m3u8
+
+#EXTINF:-1 channel-id="ifcp" group-title="Entertainment;Movies" tvg-name="IFC (Pacific)" tvc-guide-stationid="109735",IFC (Pacific)
+http://localhost:5589/hls/ifcp/stream.m3u8
+
+#EXTINF:-1 channel-id="id" group-title="Documentary" tvg-name="Investigation Discovery" tvc-guide-stationid="65342",Investigation Discovery
+http://localhost:5589/hls/id/stream.m3u8
+
+#EXTINF:-1 channel-id="idp" group-title="Documentary" tvg-name="Investigation Discovery (Pacific)" tvc-guide-stationid="80309",Investigation Discovery (Pacific)
+http://localhost:5589/hls/idp/stream.m3u8
+
+#EXTINF:-1 channel-id="ion" tvg-name="ION",ION
+http://localhost:5589/hls/ion/stream.m3u8
+
+#EXTINF:-1 channel-id="justicecentraltv" tvg-name="JusticeCentral.TV",JusticeCentral.TV
+http://localhost:5589/hls/justicecentraltv/stream.m3u8
+
+#EXTINF:-1 channel-id="kcec" tvg-name="KCEC",KCEC
+http://localhost:5589/hls/kcec/stream.m3u8
+
+#EXTINF:-1 channel-id="ktfd" tvg-name="KTFD",KTFD
+http://localhost:5589/hls/ktfd/stream.m3u8
+
+#EXTINF:-1 channel-id="lifetime" group-title="Entertainment" tvg-name="Lifetime" tvc-guide-stationid="60150",Lifetime
+http://localhost:5589/hls/lifetime/stream.m3u8
+
+#EXTINF:-1 channel-id="lifetimep" group-title="Entertainment" tvg-name="Lifetime (Pacific)" tvc-guide-stationid="60250",Lifetime (Pacific)
+http://localhost:5589/hls/lifetimep/stream.m3u8
+
+#EXTINF:-1 channel-id="livenow-from-fox" tvg-name="LiveNOW from FOX",LiveNOW from FOX
+http://localhost:5589/hls/livenow-from-fox/stream.m3u8
+
+#EXTINF:-1 channel-id="local-now" tvg-name="Local Now",Local Now
+http://localhost:5589/hls/local-now/stream.m3u8
+
+#EXTINF:-1 channel-id="localish" tvg-name="Localish",Localish
+http://localhost:5589/hls/localish/stream.m3u8
+
+#EXTINF:-1 channel-id="magnolia" group-title="Lifestyle" tvg-name="Magnolia Network" tvc-guide-stationid="67375",Magnolia Network
+http://localhost:5589/hls/magnolia/stream.m3u8
+
+#EXTINF:-1 channel-id="magnolia-network-pacific" tvg-name="Magnolia Network (Pacific)",Magnolia Network (Pacific)
+http://localhost:5589/hls/magnolia-network-pacific/stream.m3u8
+
+#EXTINF:-1 channel-id="magnoliap" group-title="Lifestyle" tvg-name="Magnolia Network (Pacific)" tvc-guide-stationid="122081",Magnolia Network (Pacific)
+http://localhost:5589/hls/magnoliap/stream.m3u8
+
+#EXTINF:-1 channel-id="msnow" group-title="News" tvg-name="MS NOW" tvc-guide-stationid="64241",MS NOW
+http://localhost:5589/hls/msnow/stream.m3u8
+
+#EXTINF:-1 channel-id="mtv" group-title="Entertainment" tvg-name="MTV" tvc-guide-stationid="60964",MTV
+http://localhost:5589/hls/mtv/stream.m3u8
+
+#EXTINF:-1 channel-id="mtvp" group-title="Entertainment" tvg-name="MTV (Pacific)" tvc-guide-stationid="64630",MTV (Pacific)
+http://localhost:5589/hls/mtvp/stream.m3u8
+
+#EXTINF:-1 channel-id="mtv-classic" tvg-name="MTV Classic",MTV Classic
+http://localhost:5589/hls/mtv-classic/stream.m3u8
+
+#EXTINF:-1 channel-id="mtv2" group-title="Entertainment" tvg-name="MTV2" tvc-guide-stationid="75077",MTV2
+http://localhost:5589/hls/mtv2/stream.m3u8
+
+#EXTINF:-1 channel-id="natgeowild" group-title="Documentary" tvg-name="Nat Geo Wild" tvc-guide-stationid="67331",Nat Geo Wild
+http://localhost:5589/hls/natgeowild/stream.m3u8
+
+#EXTINF:-1 channel-id="natgeo" group-title="Documentary" tvg-name="National Geographic" tvc-guide-stationid="49438",National Geographic
+http://localhost:5589/hls/natgeo/stream.m3u8
+
+#EXTINF:-1 channel-id="natgeop" group-title="Documentary" tvg-name="National Geographic (Pacific)" tvc-guide-stationid="71601",National Geographic (Pacific)
+http://localhost:5589/hls/natgeop/stream.m3u8
+
+#EXTINF:-1 channel-id="nba" group-title="Sports" tvg-name="NBA TV" tvc-guide-stationid="45526",NBA TV
+http://localhost:5589/hls/nba/stream.m3u8
+
+#EXTINF:-1 channel-id="nbc" group-title="Local" tvg-name="NBC" tvc-guide-tags="Local",NBC
+http://localhost:5589/hls/nbc/stream.m3u8
+
+#EXTINF:-1 channel-id="nbcnews" group-title="News" tvg-name="NBC News Now" tvc-guide-stationid="114174",NBC News Now
+http://localhost:5589/hls/nbcnews/stream.m3u8
+
+#EXTINF:-1 channel-id="nbcsbayarea" group-title="Sports" tvg-name="NBC Sports Bay Area" tvc-guide-stationid="63138",NBC Sports Bay Area
+http://localhost:5589/hls/nbcsbayarea/stream.m3u8
+
+#EXTINF:-1 channel-id="nbcsboston" group-title="Sports" tvg-name="NBC Sports Boston" tvc-guide-stationid="49198",NBC Sports Boston
+http://localhost:5589/hls/nbcsboston/stream.m3u8
+
+#EXTINF:-1 channel-id="nbcscalifornia" group-title="Sports" tvg-name="NBC Sports California" tvc-guide-stationid="45540",NBC Sports California
+http://localhost:5589/hls/nbcscalifornia/stream.m3u8
+
+#EXTINF:-1 channel-id="nbcsn" group-title="Sports" tvg-name="NBC Sports Network" tvc-guide-stationid="194412",NBC Sports Network
+http://localhost:5589/hls/nbcsn/stream.m3u8
+
+#EXTINF:-1 channel-id="nbcsphiladelphia" group-title="Sports" tvg-name="NBC Sports Philadelphia" tvc-guide-stationid="32571",NBC Sports Philadelphia
+http://localhost:5589/hls/nbcsphiladelphia/stream.m3u8
+
+#EXTINF:-1 channel-id="necn" group-title="News" tvg-name="NECN" tvc-guide-stationid="66278",NECN
+http://localhost:5589/hls/necn/stream.m3u8
+
+#EXTINF:-1 channel-id="newsmax" tvg-name="NEWSMAX",NEWSMAX
+http://localhost:5589/hls/newsmax/stream.m3u8
+
+#EXTINF:-1 channel-id="newsnation" tvg-name="NewsNation",NewsNation
+http://localhost:5589/hls/newsnation/stream.m3u8
+
+#EXTINF:-1 channel-id="nfl" group-title="Sports" tvg-name="NFL Network" tvc-guide-stationid="45399",NFL Network
+http://localhost:5589/hls/nfl/stream.m3u8
+
+#EXTINF:-1 channel-id="nick-jr" tvg-name="Nick Jr.",Nick Jr.
+http://localhost:5589/hls/nick-jr/stream.m3u8
+
+#EXTINF:-1 channel-id="nickelodeon" tvg-name="Nickelodeon",Nickelodeon
+http://localhost:5589/hls/nickelodeon/stream.m3u8
+
+#EXTINF:-1 channel-id="nicktoons" tvg-name="Nicktoons",Nicktoons
+http://localhost:5589/hls/nicktoons/stream.m3u8
+
+#EXTINF:-1 channel-id="one-america-news" tvg-name="One America News",One America News
+http://localhost:5589/hls/one-america-news/stream.m3u8
+
+#EXTINF:-1 channel-id="own" group-title="Lifestyle" tvg-name="OWN" tvc-guide-stationid="70388",OWN
+http://localhost:5589/hls/own/stream.m3u8
+
+#EXTINF:-1 channel-id="oxygen" group-title="Entertainment" tvg-name="Oxygen" tvc-guide-stationid="70522",Oxygen
+http://localhost:5589/hls/oxygen/stream.m3u8
+
+#EXTINF:-1 channel-id="oxygenp" group-title="Entertainment" tvg-name="Oxygen (Pacific)" tvc-guide-stationid="74032",Oxygen (Pacific)
+http://localhost:5589/hls/oxygenp/stream.m3u8
+
+#EXTINF:-1 channel-id="paramountp" group-title="Entertainment" tvg-name="Paramount (Pacific)" tvc-guide-stationid="64593",Paramount (Pacific)
+http://localhost:5589/hls/paramountp/stream.m3u8
+
+#EXTINF:-1 channel-id="paramount" group-title="Entertainment" tvg-name="Paramount Network" tvc-guide-stationid="59186",Paramount Network
+http://localhost:5589/hls/paramount/stream.m3u8
+
+#EXTINF:-1 channel-id="pbs" group-title="Local" tvg-name="PBS" tvc-guide-tags="Local",PBS
+http://localhost:5589/hls/pbs/stream.m3u8
+
+#EXTINF:-1 channel-id="pbschicago" group-title="Local" tvg-name="PBS Chicago (WTTW)" tvc-guide-stationid="30415",PBS Chicago (WTTW)
+http://localhost:5589/hls/pbschicago/stream.m3u8
+
+#EXTINF:-1 channel-id="pbslakeshore" group-title="Local" tvg-name="PBS Lakeshore (WYIN)" tvc-guide-stationid="49237",PBS Lakeshore (WYIN)
+http://localhost:5589/hls/pbslakeshore/stream.m3u8
+
+#EXTINF:-1 channel-id="pbs12" tvg-name="PBS12",PBS12
+http://localhost:5589/hls/pbs12/stream.m3u8
+
+#EXTINF:-1 channel-id="petstv" tvg-name="Pets.TV",Pets.TV
+http://localhost:5589/hls/petstv/stream.m3u8
+
+#EXTINF:-1 channel-id="pickleball-tv" tvg-name="Pickleball TV",Pickleball TV
+http://localhost:5589/hls/pickleball-tv/stream.m3u8
+
+#EXTINF:-1 channel-id="pop" tvg-name="Pop",Pop
+http://localhost:5589/hls/pop/stream.m3u8
+
+#EXTINF:-1 channel-id="portlandia" tvg-name="Portlandia",Portlandia
+http://localhost:5589/hls/portlandia/stream.m3u8
+
+#EXTINF:-1 channel-id="qvc" tvg-name="QVC",QVC
+http://localhost:5589/hls/qvc/stream.m3u8
+
+#EXTINF:-1 channel-id="recipetv" tvg-name="Recipe.TV",Recipe.TV
+http://localhost:5589/hls/recipetv/stream.m3u8
+
+#EXTINF:-1 channel-id="rmpbs" tvg-name="RMPBS",RMPBS
+http://localhost:5589/hls/rmpbs/stream.m3u8
+
+#EXTINF:-1 channel-id="roar" tvg-name="ROAR",ROAR
+http://localhost:5589/hls/roar/stream.m3u8
+
+#EXTINF:-1 channel-id="science" group-title="Documentary" tvg-name="Science" tvc-guide-stationid="57390",Science
+http://localhost:5589/hls/science/stream.m3u8
+
+#EXTINF:-1 channel-id="scripps-news" tvg-name="Scripps News",Scripps News
+http://localhost:5589/hls/scripps-news/stream.m3u8
+
+#EXTINF:-1 channel-id="espnsec" group-title="Sports" tvg-name="SEC Network" tvc-guide-stationid="89714",SEC Network
+http://localhost:5589/hls/espnsec/stream.m3u8
+
+#EXTINF:-1 channel-id="showtime" group-title="Movies;Showtime" tvg-name="Showtime" tvc-guide-stationid="91620",Showtime
+http://localhost:5589/hls/showtime/stream.m3u8
+
+#EXTINF:-1 channel-id="smithsonian" group-title="Documentary" tvg-name="Smithsonian Channel" tvc-guide-stationid="58532",Smithsonian Channel
+http://localhost:5589/hls/smithsonian/stream.m3u8
+
+#EXTINF:-1 channel-id="smithsonianp" group-title="Documentary" tvg-name="Smithsonian Channel (Pacific)" tvc-guide-stationid="82695",Smithsonian Channel (Pacific)
+http://localhost:5589/hls/smithsonianp/stream.m3u8
+
+#EXTINF:-1 channel-id="start-tv" tvg-name="Start TV",Start TV
+http://localhost:5589/hls/start-tv/stream.m3u8
+
+#EXTINF:-1 channel-id="starz" group-title="Movies;Starz" tvg-name="Starz" tvc-guide-stationid="34941",Starz
+http://localhost:5589/hls/starz/stream.m3u8
+
+#EXTINF:-1 channel-id="starzp" group-title="Movies;Starz" tvg-name="Starz (Pacific)" tvc-guide-stationid="34949",Starz (Pacific)
+http://localhost:5589/hls/starzp/stream.m3u8
+
+#EXTINF:-1 channel-id="stories-by-amc" tvg-name="Stories by AMC",Stories by AMC
+http://localhost:5589/hls/stories-by-amc/stream.m3u8
+
+#EXTINF:-1 channel-id="sundancetv" group-title="Movies" tvg-name="SundanceTV" tvc-guide-stationid="71280",SundanceTV
+http://localhost:5589/hls/sundancetv/stream.m3u8
+
+#EXTINF:-1 channel-id="sundancetvp" group-title="Movies" tvg-name="SundanceTV (Pacific)" tvc-guide-stationid="78806",SundanceTV (Pacific)
+http://localhost:5589/hls/sundancetvp/stream.m3u8
+
+#EXTINF:-1 channel-id="syfy" group-title="Entertainment" tvg-name="Syfy" tvc-guide-stationid="58623",Syfy
+http://localhost:5589/hls/syfy/stream.m3u8
+
+#EXTINF:-1 channel-id="syfyp" group-title="Entertainment" tvg-name="Syfy (Pacific)" tvc-guide-stationid="65626",Syfy (Pacific)
+http://localhost:5589/hls/syfyp/stream.m3u8
+
+#EXTINF:-1 channel-id="tastemade" tvg-name="Tastemade",Tastemade
+http://localhost:5589/hls/tastemade/stream.m3u8
+
+#EXTINF:-1 channel-id="tbs" group-title="Entertainment" tvg-name="TBS" tvc-guide-stationid="58515",TBS
+http://localhost:5589/hls/tbs/stream.m3u8
+
+#EXTINF:-1 channel-id="tbsp" group-title="Entertainment" tvg-name="TBS (Pacific)" tvc-guide-stationid="67890",TBS (Pacific)
+http://localhost:5589/hls/tbsp/stream.m3u8
+
+#EXTINF:-1 channel-id="tcm" group-title="Movies" tvg-name="TCM" tvc-guide-stationid="64312",TCM
+http://localhost:5589/hls/tcm/stream.m3u8
+
+#EXTINF:-1 channel-id="tcmp" group-title="Movies" tvg-name="TCM (Pacific)" tvc-guide-stationid="64312" tvg-shift="3",TCM (Pacific)
+http://localhost:5589/hls/tcmp/stream.m3u8
+
+#EXTINF:-1 channel-id="teennick" tvg-name="TeenNick",TeenNick
+http://localhost:5589/hls/teennick/stream.m3u8
+
+#EXTINF:-1 channel-id="telemundo-denver" tvg-name="Telemundo Denver",Telemundo Denver
+http://localhost:5589/hls/telemundo-denver/stream.m3u8
+
+#EXTINF:-1 channel-id="tennis" group-title="Sports" tvg-name="Tennis Channel" tvc-guide-stationid="60316",Tennis Channel
+http://localhost:5589/hls/tennis/stream.m3u8
+
+#EXTINF:-1 channel-id="tennis2" group-title="Sports" tvg-name="Tennis Channel 2" tvc-guide-stationid="137752",Tennis Channel 2
+http://localhost:5589/hls/tennis2/stream.m3u8
+
+#EXTINF:-1 channel-id="the-nest" tvg-name="The Nest",The Nest
+http://localhost:5589/hls/the-nest/stream.m3u8
+
+#EXTINF:-1 channel-id="the-walking-dead-universe" tvg-name="The Walking Dead Universe",The Walking Dead Universe
+http://localhost:5589/hls/the-walking-dead-universe/stream.m3u8
+
+#EXTINF:-1 channel-id="weather" group-title="News" tvg-name="The Weather Channel" tvc-guide-stationid="58812",The Weather Channel
+http://localhost:5589/hls/weather/stream.m3u8
+
+#EXTINF:-1 channel-id="thegrio" tvg-name="theGRIO",theGRIO
+http://localhost:5589/hls/thegrio/stream.m3u8
+
+#EXTINF:-1 channel-id="tlc" group-title="Lifestyle" tvg-name="TLC" tvc-guide-stationid="57391",TLC
+http://localhost:5589/hls/tlc/stream.m3u8
+
+#EXTINF:-1 channel-id="tlcp" group-title="Lifestyle" tvg-name="TLC (Pacific)" tvc-guide-stationid="79911",TLC (Pacific)
+http://localhost:5589/hls/tlcp/stream.m3u8
+
+#EXTINF:-1 channel-id="tnt" group-title="Entertainment" tvg-name="TNT" tvc-guide-stationid="42642",TNT
+http://localhost:5589/hls/tnt/stream.m3u8
+
+#EXTINF:-1 channel-id="tntp" group-title="Entertainment" tvg-name="TNT (Pacific)" tvc-guide-stationid="61340",TNT (Pacific)
+http://localhost:5589/hls/tntp/stream.m3u8
+
+#EXTINF:-1 channel-id="travel" group-title="Lifestyle" tvg-name="Travel" tvc-guide-stationid="59303",Travel
+http://localhost:5589/hls/travel/stream.m3u8
+
+#EXTINF:-1 channel-id="travelp" group-title="Lifestyle" tvg-name="Travel (Pacific)" tvc-guide-stationid="64525",Travel (Pacific)
+http://localhost:5589/hls/travelp/stream.m3u8
+
+#EXTINF:-1 channel-id="true-crmz" tvg-name="True CRMZ",True CRMZ
+http://localhost:5589/hls/true-crmz/stream.m3u8
+
+#EXTINF:-1 channel-id="trutv" group-title="Entertainment" tvg-name="truTV" tvc-guide-stationid="64490",truTV
+http://localhost:5589/hls/trutv/stream.m3u8
+
+#EXTINF:-1 channel-id="trutvp" group-title="Entertainment" tvg-name="truTV (Pacific)" tvc-guide-stationid="65717",truTV (Pacific)
+http://localhost:5589/hls/trutvp/stream.m3u8
+
+#EXTINF:-1 channel-id="tudn" tvg-name="TUDN",TUDN
+http://localhost:5589/hls/tudn/stream.m3u8
+
+#EXTINF:-1 channel-id="tvland" group-title="Entertainment" tvg-name="TV Land" tvc-guide-stationid="73541",TV Land
+http://localhost:5589/hls/tvland/stream.m3u8
+
+#EXTINF:-1 channel-id="tvlandp" group-title="Entertainment" tvg-name="TV Land (Pacific)" tvc-guide-stationid="74134",TV Land (Pacific)
+http://localhost:5589/hls/tvlandp/stream.m3u8
+
+#EXTINF:-1 channel-id="tyt-network" tvg-name="TYT Network",TYT Network
+http://localhost:5589/hls/tyt-network/stream.m3u8
+
+#EXTINF:-1 channel-id="usa" group-title="Entertainment" tvg-name="USA Network" tvc-guide-stationid="58452",USA Network
+http://localhost:5589/hls/usa/stream.m3u8
+
+#EXTINF:-1 channel-id="usap" group-title="Entertainment" tvg-name="USA Network (Pacific)" tvc-guide-stationid="74030",USA Network (Pacific)
+http://localhost:5589/hls/usap/stream.m3u8
+
+#EXTINF:-1 channel-id="vh1" group-title="Entertainment" tvg-name="VH1" tvc-guide-stationid="60046",VH1
+http://localhost:5589/hls/vh1/stream.m3u8
+
+#EXTINF:-1 channel-id="vh1p" group-title="Entertainment" tvg-name="VH1 (Pacific)" tvc-guide-stationid="64634",VH1 (Pacific)
+http://localhost:5589/hls/vh1p/stream.m3u8
+
+#EXTINF:-1 channel-id="wetv" group-title="Entertainment" tvg-name="WE tv" tvc-guide-stationid="59296",WE tv
+http://localhost:5589/hls/wetv/stream.m3u8
+
+#EXTINF:-1 channel-id="wetvp" group-title="Entertainment" tvg-name="WE tv (Pacific)" tvc-guide-stationid="108192",WE tv (Pacific)
+http://localhost:5589/hls/wetvp/stream.m3u8
+
+#EXTINF:-1 channel-id="world-at-war" tvg-name="World at War",World at War
+http://localhost:5589/hls/world-at-war/stream.m3u8
+
+#EXTINF:-1 channel-id="youtube-tv-zen" tvg-name="YouTube TV Zen",YouTube TV Zen
+http://localhost:5589/hls/youtube-tv-zen/stream.m3u8
